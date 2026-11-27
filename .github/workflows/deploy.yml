@@ -28,7 +28,7 @@ jobs:
           cache: "npm"
 
       - name: Install dependencies
-        run: nmp install
+        run: npm install
 
       - name: Build Sitemap
         run: npm build
