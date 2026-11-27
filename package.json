@@ -1,13 +1,13 @@
 {
-  "name": "ror-player",
+  "name": "battante-player",
   "version": "1.0.0",
-  "description": "A pattern-based drumming machine based on TypeScript, beatbox.js, Vue.js and Bootstrap.",
+  "description": "A pattern-based drumming machine based on TypeScript, beatbox.js, Vue.js and Bootstrap customized for La Battante.",
   "license": "AGPL-3",
   "private": true,
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/beatboxjs/ror-player.git"
+    "url": "https://github.com/arribeth/battante-player.git"
   },
   "scripts": {
     "build": "vite build",
