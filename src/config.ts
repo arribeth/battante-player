@@ -302,7 +302,7 @@ const config: Config = {
 		"cultural-appropriation": () => getI18n().t("config.category-cultural-appropriation")
 	},
 
-	tuneOfTheYear: "The Roof Is on Fire",
+	tuneOfTheYear: "Coupe-Decale",
 
 	defaultSpeed: 100
 };
