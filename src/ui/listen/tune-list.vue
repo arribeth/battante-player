@@ -45,10 +45,6 @@
 
 <template>
 	<div class="bb-tune-list">
-		<PatternListFilter v-model="filter" :show-custom="false" />
-
-		<hr />
-
 		<ul class="nav nav-pills flex-column flex-nowrap" ref="tuneListRef">
 			<li v-for="thisTuneName in tuneList" :key="thisTuneName" class="nav-item">
 				<a class="nav-link" :class="{ active: thisTuneName == tuneName }" href="javascript:" @click="tuneName = thisTuneName" draggable="false">

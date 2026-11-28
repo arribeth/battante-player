@@ -204,10 +204,6 @@
 
 <template>
 	<div class="bb-pattern-list">
-		<PatternListFilter v-model="filter" />
-
-		<hr />
-
 		<div class="bb-pattern-list-tunes">
 			<div v-for="tune in visibleTunes" :key="tune.tuneName" class="card">
 				<div class="card-header">
