@@ -450,7 +450,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				ms: "@ls",
 				hs: "@ls",
 				sn: "                                                                r r X r r r X r r r X r r r X r r r X r r r X r r r X r r r X r                                                                                                                                 ",
-				ag: "                                                                                                                               o o a o  o o a o  o a o ",
+				ag: "                                                                                                                                o o ao  o o ao  oao oao oo o ao a  o o ao o o ao",
 			},
 			"Tourne techno": {
 				loop: true,
@@ -546,10 +546,13 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 		descriptionFilename: "reggae-ragga",
 		patterns: {
 			"Intro": {
-				ls: "      XXXXXXX         XXX XXX   ",
-				ms: "@ls",
-				hs: "@ls",
-				ot: "D  D            D  D            ",
+				ls: "            XXXX            XXXX    XXXX    XXXX XX XX XX XX  XX",
+				ms: "            XXXX            XXXX    XXXX    XXXX XX XX XX XXXX  ",
+				hs: "@ms",
+				re: "fXXfXXfXXfXX    fXXfXXfXXfXX    fXXf    fXXf    f  f  f  f      ",
+				sn: "            XXXX            XXXX    XXXX    XXXX XX XX XX XX    ",
+				ta: "@sn",
+				ag: "            oooo            oooo    oooo    oooo oo oo oo oo    ",
 			},
 			"Tourne Reggae": {
 				loop:true,
@@ -707,7 +710,22 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 		},
 		exampleSong: ["Intro", "Tune", "Tune", "Break 1", "Tune", "Tune", "Break 2", "Tune", "Tune", "Beast Break", "Tune", "Tune", "Beast Break Inverted"]
 	},
-
+	'joy-of-friends': {
+		displayName: "Joy of Friends",
+		descriptionFilename: "joy-of-friends",
+		patterns: {
+			"Tune": {
+				"ls": "X X       X",
+				"ms": "    X  X",
+				"hs": "            X X",
+				"sn": "X..X..XXX.......",
+				"ta": "X X  X X XXX",
+				"ag": "o   a a o   aaoo",
+				"sh": "X..X....X..X....",
+				"length": 4
+			}
+		}
+	}
 };
 
 const defaultTunes: { [tuneName: string]: Tune } = { };
