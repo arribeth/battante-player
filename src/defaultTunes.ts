@@ -291,6 +291,12 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 		categories: [ "uncommon", "tricky", "western" ],
 		sheet: sheetUrl + "pekurinen.pdf",
 		descriptionFilename: "pekurinen",
+		audios:[
+			{
+			title:"Enregistrement stage",
+			url:"https://batucada-la-battante.org/audio/pekurinen.mp3"
+			}
+		],
 		patterns: {
 			Tune: {
 				loop: true,

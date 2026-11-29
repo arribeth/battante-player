@@ -87,6 +87,15 @@
 		</p>
 		<p v-if="tune.sheet"><a :href="tune.sheet" target="_blank">{{i18n.t("tune-info.tune-sheet-pdf")}}</a></p>
 
+    <div class="bb-tune-info-audios" v-if="tune.audios">
+      <h2>{{i18n.t("tune-info.audio")}}</h2>
+
+      <div class="bb-tune-info-audio" v-for="audio in tune.audios" v-bind:key="audio.url">
+        <legend>{{audio.title}}</legend>
+        <audio v-bind:src="audio.url" controls v-bind:title="audio.title"/>
+      </div>
+    </div>
+
 		<div v-if="tune.video">
 			<h2>{{i18n.t("tune-info.video")}}</h2>
 			<div class="bb-tune-info-video">
@@ -142,6 +151,15 @@
 				height: 100%;
 			}
 		}
+
+    .bb-tune-info-audios {
+      .bb-tune-info-audio {
+        audio {
+          width: 100%;
+        }
+      }
+    }
+
 
 		.bb-pattern-placeholder.bb-pattern-placeholder.bb-pattern-placeholder .actions {
 			font-size: 28px;
