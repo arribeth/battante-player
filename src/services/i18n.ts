@@ -4,7 +4,7 @@ import { createInstance } from "i18next";
 import LanguageDetector from "i18next-browser-languagedetector";
 import { defineComponent, ref } from "vue";
 
-const DEFAULT_LANGUAGE = "en";
+const DEFAULT_LANGUAGE = "fr";
 
 const LANG_LOCAL_STORAGE = "lang";
 const LANG_QUERY = "lang";
