@@ -1,5 +1,4 @@
-**Signe:** tenez une main paume vers le haut et tournez-la à gauche et à droite
-comme les lumières bleues d'une voiture de police
+**Signe:** Doigt d'honneur
 
 ## Contexte
 
@@ -7,15 +6,6 @@ comme les lumières bleues d'une voiture de police
 chanson [Sound of da Police](https://en.wikipedia.org/wiki/Sound_of_da_Police)
 du rappeur KRS-One. La chanson critique la brutalité policière et le racisme
 systémique.
-
-## Difficulté
-
-* **Surdo Grave :** facile
-* **Surdo Moyen/Aigu:** moyenne
-* **Repi:** difficile
-* **Caisse claire:** facile
-* **Tamborim:** moyenne
-* **Agogô:** facile
 
 ## Breaks
 
@@ -25,3 +15,9 @@ systémique.
   paume vers le haut, se déplaçant de bas en haut)
 
 * **Cri** Oo se prononce Woup !
+
+## Ressources
+
+### Surdo 
+
+ * [Vidéo surdo 1 et 2](https://la-battante.frama.space/s/xCsrzwNkKcXgsWb)

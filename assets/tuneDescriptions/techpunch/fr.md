@@ -13,3 +13,9 @@ et transmise par la Batucada de Grenoble pour la partie Punch.
 de haut en bas)
 * **Break Killing in the name of** Poing fermé, levé, index et auriculaire déplié 
 * **Break 1** Signe 1
+
+## Ressources
+
+### Surdo
+ * [Video sudo 1 et 2 - Techno](https://la-battante.frama.space/s/6xi6RnHipE5AD8Y)
+ * [Video surdo 1 et 2 - Ti Punch](https://la-battante.frama.space/s/nFmSsMyB6A8Z4SY)

@@ -1,4 +1,4 @@
-**Signe:** *(À définir.)*
+**Signe:** Un index qui tourne autour de l'autre.
 
 ## Contexte
 
@@ -11,16 +11,4 @@ modifier les lois pour autoriser un service civil pacifique et non militaire.
 
 **Contexte musical:** *(+ d'infos nécessaires)*
 
-**Signe:** *(À définir.)*
-
 **Histoire:** Présenté par RoR Helsinki au TNM 2019 en Lithuanie.
-
-## Difficulté
-
-* **Surdo Grave :** facile
-* **Surdo Moyen:** facile
-* **Surdo aigu:** facile
-* **Repi:** compliqué
-* **Caisse Claire:** complexe
-* **Tamborim:** complexe
-* **Agogô:** moyenne
