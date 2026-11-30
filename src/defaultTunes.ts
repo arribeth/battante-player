@@ -546,8 +546,8 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 		descriptionFilename: "reggae-ragga",
 		patterns: {
 			"Intro": {
-				ls: "            XXXX            XXXX    XXXX    XXXX XX XX XX XX  XX",
-				ms: "            XXXX            XXXX    XXXX    XXXX XX XX XX XXXX  ",
+				ls: "            XXXX            XXXX    XXXX    XXXX XX XX XX XX    ",
+				ms: "            XXXX            XXXX    XXXX    XXXX XX XX XX XXXXXX",
 				hs: "@ms",
 				re: "fXXfXXfXXfXX    fXXfXXfXXfXX    fXXf    fXXf    f  f  f  f      ",
 				sn: "            XXXX            XXXX    XXXX    XXXX XX XX XX XX    ",
