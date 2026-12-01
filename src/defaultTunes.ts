@@ -543,8 +543,16 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 	},
 	'reggae-ragga': {
 		displayName: "Reggae Ragga",
-		sheet: sheetUrl + "sound-of-da-police.pdf",
 		descriptionFilename: "reggae-ragga",
+		audios: [
+			{
+				title:"Enregistrement stage",
+				url:"https://batucada-la-battante.org/audio/reggae-ragga.mp3"
+			},
+			{
+			url:"https://la-battante.frama.space/s/oFMYdGe4J66SpgN/download",
+			title:"Enregistrement live d'une (très ?) ancienne répet"
+		}],
 		patterns: {
 			"Intro": {
 				ls: "            XXXX            XXXX    XXXX    XXXX XX XX XX XX    ",
