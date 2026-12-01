@@ -161,7 +161,7 @@
 		</div>
 		<ul class="actions icon-list">
 			<li><a href="javascript:" v-tooltip="i18n.t('pattern-placeholder.listen-tooltip')" @click="playPattern()" draggable="false"><fa :icon="abstractPlayerRef?.playerRef?.playing ? 'stop' : 'play-circle'"></fa></a></li>
-			<li><a href="javascript:" v-tooltip="readonly ? i18n.t('pattern-placeholder.show-notes-tooltip') : i18n.t('pattern-placeholder.edit-notes-tooltip')" @click="editPattern()" draggable="false"><fa icon="pen"/></a></li>
+			<li><a href="javascript:" v-tooltip="readonly ? i18n.t('pattern-placeholder.show-notes-tooltip') : i18n.t('pattern-placeholder.edit-notes-tooltip')" @click="editPattern()" draggable="false"><fa icon="file-lines"/></a></li>
 			<li v-if="hasLocalChanges"><a href="javascript:" v-tooltip="i18n.t('pattern-placeholder.restore-tooltip')" @click="restore()" draggable="false"><fa icon="eraser"/></a></li>
 			<slot :getPlayer="() => { abstractPlayerRef!.getOrCreatePlayer(); return abstractPlayerRef!.playerRef!; }"/>
 		</ul>

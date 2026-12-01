@@ -262,7 +262,7 @@
 	"restore-title": "Restaurer l'original",
 	"restore-ok": "Restaurer",
 	"listen-tooltip": "Ecouter",
-	"show-notes-tooltip": "Montrer les notes",
+	"show-notes-tooltip": "Voir la partition",
 	"edit-notes-tooltip": "Editer les notes",
 	"restore-tooltip": "Restaurer l'original",
 	"restore-message": "Êtes-vous sûr.e de vouloir annuler les modifications de {{patternName}} ({{tuneName}}) et restaurer le break original ?",
