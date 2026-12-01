@@ -75,16 +75,6 @@
 
 		<div v-html="tuneDescriptionHtml"></div>
 
-		<h2>{{i18n.t("tune-info.notation")}}</h2>
-		<p>
-			<em>
-				<T k="tune-info.notation-info">
-					<template #pen>
-						<fa icon="pen"></fa>
-					</template>
-				</T>
-			</em>
-		</p>
 		<p v-if="tune.sheet"><a :href="tune.sheet" target="_blank">{{i18n.t("tune-info.tune-sheet-pdf")}}</a></p>
 
     <div class="bb-tune-info-audios" v-if="tune.audios">
