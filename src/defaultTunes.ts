@@ -486,6 +486,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				ta: "@ls",
 				ag: "ooooooooooooo   ",
 				ot: "              A ",
+				volumeHack: crescendo(13)
 			},
 			"Tourne 2": {
 				loop: true,
