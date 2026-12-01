@@ -1,3 +1,5 @@
+**Version ROR - à vérifier/adapter et enrichir avec nos ressources**
+
 **Signe:** Un index qui tourne autour de l'autre.
 
 ## Contexte

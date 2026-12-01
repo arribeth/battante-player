@@ -1,3 +1,5 @@
+**Version ROR - à vérifier/adapter et enrichir avec nos ressources**
+
 Ce morceau est un des fondamentaux de RoR, souvent appelé "Karla".
 
 Il sonne un peu, comme son nom sous-entend, à une mitraillette. Les breaks ont

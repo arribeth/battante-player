@@ -1,3 +1,5 @@
+**Retranscription en cours**
+
 **Signe:** Main au dessus de la tête, paume vers le haut, faire des va et vient de haut en bas.
 
 ## Contexte

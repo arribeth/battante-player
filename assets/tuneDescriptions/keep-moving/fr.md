@@ -1,3 +1,5 @@
+**Version ROR - à vérifier/adapter et enrichir avec nos ressources**
+
 **Signe:** "Marcher" avec deux doigts d'une main.
 
 ## Contexte

@@ -1,5 +1,6 @@
-**Signe:** Doigt d'honneur
+**Version ROR - à vérifier/adapter et enrichir avec nos ressources**
 
+**Signe:** 🖕
 ## Contexte
 
 **Histoire:** Le morceau a été adapté par RoR Frankfort en 2022 à partir de la

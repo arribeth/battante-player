@@ -1,4 +1,4 @@
-**Message de service pour Gasp : Coucou, j'ai pris le contrôle... C'est bon on fait ce qu'on veut !** 
+**Version ROR - à vérifier/adapter et enrichir avec nos ressources** 
 
 Ce morceau existe en 2 signatures rythmiques. Une en 4/4, qui est plus souvent
 jouée avec parfois un changement pour un rythme 3/4 le temps d'augmenter la
