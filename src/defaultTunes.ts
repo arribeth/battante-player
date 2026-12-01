@@ -505,7 +505,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				ag: " a aa a  a aooa         oooooooo",
 				sh: "..X...X...X...X...X...X...X...XX",
 				volumeHack: {
-					re:{0:0.3},
+					re:{0:0.5},
 					ms:{0:1.5},
 					hs:{0:1.5}
 				}
@@ -546,8 +546,9 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				ta: "  XX  X  X X  X   XX  X  X X  X ",
 				ag: "o aao aa  aaoaaao aao aa  aaoaaa",
 				volumeHack: {
-					ms:{0:2},
-					hs:{0:2}
+					ms:{0:1.5},
+					hs:{0:1.5},
+					re:{0:0.5}
 				}
 			},
 			"Break 1": {
@@ -587,8 +588,9 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				ta: "  X   X   X  X X",
 				ag: "o ao  a o ao a a",
 				volumeHack: {
-					ms:{0:2},
-					hs:{0:2}
+					ms:{0:1.5},
+					hs:{0:1.5},
+					re:{0:0.5}
 				}
 			},
 		},
@@ -621,6 +623,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 	'enredo': {
 		displayName: "Enredo",
 		descriptionFilename: "enredo",
+		speed: 80,
 		patterns: {
 			Tourne: {
 				loop:true,
@@ -631,7 +634,12 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				sn: "X..X..X.X..X.ff.X..X..X.X..X.ff.X..X..X.X..X.ff.X..X..X.X..X.ff.",
 				ta: "X           XX XX           XX XX   XX XX   XX X  X   X   X  X X",
 				ag: " a aa o o a ao o a aa o a o ao o a aa o o a ao o a aa o a o ao o",
-				sh: "X..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..X"
+				sh: "X..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..XX..X",
+				volumeHack: {
+					ms:{0:1.5},
+					hs:{0:1.5},
+					re:{0:0.5}
+				}
 			},
 			"Break enroulé": {
 				ls: "                  X                       X                 X                       X           ",
@@ -642,7 +650,12 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				ta: "X  X     X  X     X     X                       X   X   X   X   X   X   X   X   X   X   X   X   ",
 				ag: "a  a     a  a     o     a                                                                       ",
 				sh: "X  .  .  .  X     X     X                       X  .  .  X  X  .  .  X  X  .  .  X  X  .  .  X  ",
-				time: 12
+				time: 12,
+				volumeHack: {
+					ms:{48:1.5},
+					hs:{48:1.5},
+					re:{48:0.5}
+				}
 			},
 			"Break 4": {
 				ls: "            X                             X                                                     X                                         X     X                                   X     X     X                             X     X     X     X                             X     X                                         X     X                       X                       X           X   X   X   X   X   X   X                 X                 X                       X           ",
@@ -653,7 +666,12 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				ta: "X                       X  X     X  X     X     X                                               X                                         X     X                                   X     X     X                             X     X     X     X                             X     X                                         X     X                       X                       X           X   X   X   X   X   X   X                       X   X   X   X   X   X   X   X   X   X   X   X   ",
 				ag: "   a     a  a     o     a  a     a  a     o     a                                               o                                         o     o                                   o     o     o                             o     o     o     o                             o     o                                         o     o                       o                       o           o   o   o   o   o   o   o                                                                       ",
 				sh: "X  .  .  X  X  .  .  X  X  .  .  .  X     X     X                                               X                                         X     X                                   X     X     X                             X     X     X     X                             X     X                                         X     X                       X                       X           X   X   X   X   X   X   X                       X  .  .  X  X  .  .  X  X  .  .  X  X  .  .  X  ",
-				time: 12
+				time: 12,
+				volumeHack: {
+					ms:{0:1.5,48:1,432:1.5},
+					hs:{0:1.5,48:1,432:1.5},
+					re:{0:0.5,48:1,432:0.5}
+				}
 			},
 
 		},
