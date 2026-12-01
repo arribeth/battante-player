@@ -520,6 +520,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 			url:"https://la-battante.frama.space/s/oFMYdGe4J66SpgN/download",
 			title:"Enregistrement live d'une (très ?) ancienne répet"
 		}],
+		speed:60,
 		patterns: {
 			"Intro": {
 				ls: "            XXXX            XXXX    XXXX    XXXX XX XX XX XX    ",
@@ -539,6 +540,10 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				sn: "..XX..XX..XXffXX..XX..XX..XXffXX",
 				ta: "  XX  X  X X  X   XX  X  X X  X ",
 				ag: "o aao aa  aaoaaao aao aa  aaoaaa",
+				volumeHack: {
+					ms:{0:2},
+					hs:{0:2}
+				}
 			},
 			"Break 1": {
 				ls: "X               X               X  X  X         ",
@@ -576,6 +581,10 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				sn: "..X...X...X..X.X",
 				ta: "  X   X   X  X X",
 				ag: "o ao  a o ao a a",
+				volumeHack: {
+					ms:{0:2},
+					hs:{0:2}
+				}
 			},
 		},
 		exampleSong: ["Intro", "Tourne Reggae", "Tourne Reggae", "Break 1", "Tourne Reggae", "Break mains levées", "Tourne Reggae", "Break 2", "Tourne Ragga", "Tourne Ragga", "Tourne Ragga"]
