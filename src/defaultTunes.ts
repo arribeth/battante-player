@@ -477,6 +477,11 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				re: "XhrhXhrhXhrhXhrrXhrhXhrhXhrhXhrr",
 				sn: "..X...X...X...X...X...X...X...XX",
 				sh: "..X...X...X...X...X...X...X...XX",
+				volumeHack: {
+					hs:{0:1.5},
+					re:{0:0.3},
+					sn:{0:0.3}
+				}
 			},
 			"Break": {
 				ls: "XXXXXXXXXXXXX   ",
