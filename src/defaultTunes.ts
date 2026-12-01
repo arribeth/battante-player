@@ -504,6 +504,11 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 				ta: "XX    XXXX    XXXX    XXX  XXXX ",
 				ag: " a aa a  a aooa         oooooooo",
 				sh: "..X...X...X...X...X...X...X...XX",
+				volumeHack: {
+					re:{0:0.3},
+					ms:{0:1.5},
+					hs:{0:1.5}
+				}
 			}
 		},
 		exampleSong: ["Tourne 1", "Tourne 1", "Break", "Tourne 2", "Tourne 2", "Break", "Tourne 1", "Break", "Tourne 2"]
