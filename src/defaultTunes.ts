@@ -469,6 +469,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 	'Jungle': {
 		displayName: "Jungle",
 		descriptionFilename: "jungle",
+		videoPlayer:"https://la-battante.frama.space/s/mWLadaJ5aiWJe99/download",
 		patterns: {
 			"Tourne 1": {
 				loop: true,

@@ -17,6 +17,7 @@ export const tuneValidator = z.object({
 	displayName: z.string().optional(),
 	sheet: z.string().optional(),
 	video: z.string().optional(),
+	videoPlayer: z.string().optional(),
 	audios:z.array(z.object({
 		title:z.string().optional(),
 		url:z.string()

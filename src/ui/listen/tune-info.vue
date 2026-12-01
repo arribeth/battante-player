@@ -93,6 +93,13 @@
 			</div>
 		</div>
 
+    <div v-if="tune.videoPlayer">
+      <h2>{{i18n.t("tune-info.video")}}</h2>
+      <div class="bb-tune-info-videoPlayer">
+        <video :src="tune.videoPlayer" controls width="100%" height="100%"> </video>
+      </div>
+    </div>
+
 		<h2 v-if="tuneDescriptionHtml || tune.sheet" class="d-flex align-items-center">
 			<span class="flex-grow-1">{{i18n.t("tune-info.sounds")}}</span>
 			<PlaybackSettingsPicker v-model="playbackSettings" :default-speed="tune.speed" />
