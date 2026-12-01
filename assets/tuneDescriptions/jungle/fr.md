@@ -1,4 +1,4 @@
-**Retranscription terminée, ajout des ressources en cours. Faites signe pour toute modif.**
+**Retranscription et ajout des ressources du framaspace terminé. Faites signe pour toute modif.**
 
 **Signe:** Griffer avec la main tel un félin de la Jungle !
 
@@ -16,4 +16,6 @@ Sur la tourne 1, caisses et répik jouent faible pour laisser la place au surdos
 Sur la tourne 2, les caisses jouent fort en rimshot pour bien marquer le contre-temps.
 
 ## Ressources
- ** À venir. En attente de les récupérer sur le framaspace **
+ * [Audio Caisse et Surdo 3 - Tourne 1](https://la-battante.frama.space/s/BbBfTSAsq4WQn4Q)
+ * [Audio Caisse et Surdo 1 et 2 - Tourne 2](https://la-battante.frama.space/s/LrTkwRoC8DLi7GJ)
+ * [Vidéo tourne Répik](https://la-battante.frama.space/s/Fx4SaLo5t8rxK67)
