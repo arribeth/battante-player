@@ -677,7 +677,20 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 					re:{0:0.5,48:1,432:0.5}
 				}
 			},
-
+			"Tourne Funk": {
+				ls: "X     X   X  X  X     X       X",
+				ms: "X     X   X  X  X     X",
+				hs: "X     X   X  X  X     X X X X XX",
+				re: "XXrhXXrhXXrhXXrhXXrhXXrhXXrhXXrh",
+				sn: "....X.......X.......X.......X...",
+				ta: "    X     X  X  X       X X X XX",
+				sh: ".X.XXX.X.X.X.X.X.X.X.X.X.X.X.X.X",
+				volumeHack: {
+					ms:{0:1.5},
+					hs:{0:1.5},
+					re:{0:0.5}
+				}
+			}
 		},
 		exampleSong: ["Tourne", "Break enroulé", "Tourne", "Break 4", "Tourne"]
 	},
