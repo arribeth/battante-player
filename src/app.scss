@@ -11,7 +11,7 @@
   --bs-nav-pills-link-active-bg:var(--accent-color);
   --bs-dropdown-link-active-bg:var(--accent-color);
   --bs-nav-link-color:rgb(var(--link-color));
-  --bs-link-color-rgb:var(--link-color);
+  --bs-link-color-rgb:var(--link-color) !important;
   --bs-link-color:rgb(var(--link-color));
   --bs-link-hover-color:rgb(var(--link-color))
 }

@@ -9,6 +9,7 @@
 	import Compose from "./compose/compose.vue";
 	import { useRefWithOverride } from "../utils";
 	import { useI18n } from "../services/i18n";
+  import Logo from "./logo.vue";
 
 	const props = defineProps<{
 		storage: Record<string, string>;
@@ -51,6 +52,7 @@
 			<span class="bb-sidebar-toggle-container" ref="sidebarToggleContainer"></span>
 			<span class="nav-item"><a class="nav-link" :class="{ active: route.tab === 'listen' }" href="javascript:" @click="route.tab = 'listen'">{{i18n.t('overview.listen')}}</a></span>
 			<span class="nav-item"><a class="nav-link" :class="{ active: route.tab === 'compose' }" href="javascript:" @click="route.tab = 'compose'">{{i18n.t('overview.compose')}}</a></span>
+      <Logo />
 		</div>
 
 		<div class="bb-overview-content">
@@ -96,11 +98,16 @@
 		}
 
 		> .nav {
-			padding: 1em 1em 0 1em;
+			padding: 0.1em 5em 0 1em;
+      align-items: flex-end;
+      flex-wrap: nowrap;
 
 			@media (max-width: 767.98px) {
-				padding: 0.5em 0.5em 0 0.5em;
+				padding: 0.5em 4em 0 0.5em;
 			}
+      @media (max-width: 460px) {
+        align-items: center;
+      }
 		}
 
 		> .bb-overview-content {

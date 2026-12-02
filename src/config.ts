@@ -18,6 +18,9 @@ export type Config = {
 	/** The name of the app as it should be shown throughout the UI, such as “RoR Player” */
 	appName: string;
 
+	/** Link to the main website. Added to the logo */
+	mainWebsiteUrl:string;
+
 	/** An array listing the keys of all available instruments. */
 	instrumentKeys: Instrument[];
 
@@ -69,6 +72,8 @@ export type Config = {
 
 const config: Config = {
 	appName: document.title,
+
+	mainWebsiteUrl: "https://batucada-la-battante.org/",
 
 	instrumentKeys: [...instrumentKeys],
 
