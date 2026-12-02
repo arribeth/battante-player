@@ -628,6 +628,12 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 		displayName: "Enredo",
 		descriptionFilename: "enredo",
 		speed: 95,
+		audios: [
+			{
+				title:"Enregistrement Enredo",
+				url:"https://batucada-la-battante.org/audio/enredo.mp3"
+			}
+		],
 		patterns: {
 			Tourne: {
 				loop:true,
