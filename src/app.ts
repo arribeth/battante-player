@@ -52,3 +52,10 @@ document.getElementById('loading')!.remove();
 watchEffect(() => {
 	document.documentElement.setAttribute("data-bs-theme", theme.value);
 });
+
+
+//Fix iOS sound muted on start
+if ('audioSession' in navigator) {
+	// @ts-ignore
+	navigator.audioSession.type = 'playback';
+}
