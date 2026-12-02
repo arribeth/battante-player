@@ -205,6 +205,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 		sheet: sheetUrl + "karla-shnikov.pdf",
 		descriptionFilename: "karla-shnikov",
 		video: "https://tube.rhythms-of-resistance.org/videos/embed/cc4d0222-3713-4943-bba1-cc733cb84ccc",
+		speed: 95,
 		patterns: {
 			Tune: {
 				loop: true,
@@ -297,6 +298,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 			url:"https://batucada-la-battante.org/audio/pekurinen.mp3"
 			}
 		],
+		speed: 90,
 		patterns: {
 			Tune: {
 				loop: true,
@@ -380,6 +382,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 		sheet: sheetUrl + "sound-of-da-police.pdf",
 		descriptionFilename: "police",
 		video: "https://tube.rhythms-of-resistance.org/videos/embed/a8253384-c3bb-4b9f-a50c-aa954288bb37",
+		speed: 90,
 		patterns: {
 			Intro: {
 				ls: "      XXXXXXX         XXX XXX   ",
@@ -470,6 +473,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 		displayName: "Jungle",
 		descriptionFilename: "jungle",
 		videoPlayer:"https://la-battante.frama.space/s/mWLadaJ5aiWJe99/download",
+		speed: 85,
 		patterns: {
 			"Tourne 1": {
 				loop: true,
@@ -525,7 +529,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 			url:"https://la-battante.frama.space/s/oFMYdGe4J66SpgN/download",
 			title:"Enregistrement live d'une (très ?) ancienne répet"
 		}],
-		speed:60,
+		speed:75,
 		patterns: {
 			"Intro": {
 				ls: "            XXXX            XXXX    XXXX    XXXX XX XX XX XX    ",
@@ -623,7 +627,7 @@ const rawTunes: {[tuneName: string]: RawTune} = {
 	'enredo': {
 		displayName: "Enredo",
 		descriptionFilename: "enredo",
-		speed: 80,
+		speed: 95,
 		patterns: {
 			Tourne: {
 				loop:true,
